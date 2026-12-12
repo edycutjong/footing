@@ -39,7 +39,7 @@
     "unpdf": "^1.9.1"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.16.1",
+    "@lhci/cli": "^0.17.0",
     "@playwright/test": "^1.65.1",
     "@types/node": "^22.20.5",
     "@types/react": "^19",
